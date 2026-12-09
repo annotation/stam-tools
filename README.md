@@ -2,10 +2,12 @@
     <img src="logo.png" alt="stam logo" width="320" />
 </p>
 
+[![Project Status: Moved -- The project has been moved to a new location, and the version at that location should be considered authoritative.](https://www.repostatus.org/badges/latest/moved.svg)](https://www.repostatus.org/#moved)
 [![Crate](https://img.shields.io/crates/v/stam-tools.svg)](https://crates.io/crates/stam-tools)
 [![Docs](https://docs.rs/stam-tools/badge.svg)](https://docs.rs/stam-tools/)
-[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 ![Technology Readiness Level 8/9 - Complete - Technology complete and qualified, released for all end-users in scholarly environments.](https://w3id.org/research-technology-readiness-levels/Level8Complete.svg)
+
+***IMPORTANT NOTE: THIS PROJECT HAS MIGRATED FROM GITHUB TO [CODEBERG](https://codeberg.org/proycon/stam-tools) AND WILL NO LONGER BE UPDATED ON GITHUB !!!***
 
 # STAM Tools
 
